@@ -1,0 +1,54 @@
+/* src/style.css */
+@import "tailwindcss";
+
+/* Define variables */
+@layer base {
+  :root {
+    /* Colors */
+    --color-deepBlue: #02042a;
+    --color-lightBlue: #2b84ea;
+    --color-lightBlue300: #4b94ed;
+    --color-lightBlue500: #0b72e7;
+    --color-greenLight: #61cea6;
+    --color-grayText: #818597;
+    --color-lightGray: #e2e2e2;
+    --color-grayBlue: #344a6c;
+    --color-deepBlueHead: #162f56;
+    --color-gray2: #525a76;
+
+    /* Font */
+    --font-mullish: "Mulish", sans-serif;
+  }
+
+  /* Apply font globally */
+  body {
+    font-family: var(--font-mullish);
+  }
+}
+
+/* Create Tailwind-like utilities */
+@layer utilities {
+  /* Background colors */
+  .bg-deepBlue { background-color: var(--color-deepBlue); }
+  .bg-lightBlue { background-color: var(--color-lightBlue); }
+  .bg-lightBlue300 { background-color: var(--color-lightBlue300); }
+  .bg-lightBlue500 { background-color: var(--color-lightBlue500); }
+  .bg-greenLight { background-color: var(--color-greenLight); }
+  .bg-grayText { background-color: var(--color-grayText); }
+  .bg-lightGray { background-color: var(--color-lightGray); }
+  .bg-grayBlue { background-color: var(--color-grayBlue); }
+  .bg-deepBlueHead { background-color: var(--color-deepBlueHead); }
+  .bg-gray2 { background-color: var(--color-gray2); }
+
+  /* Text colors */
+  .text-deepBlue { color: var(--color-deepBlue); }
+  .text-lightBlue { color: var(--color-lightBlue); }
+  .text-lightBlue300 { color: var(--color-lightBlue300); }
+  .text-lightBlue500 { color: var(--color-lightBlue500); }
+  .text-greenLight { color: var(--color-greenLight); }
+  .text-grayText { color: var(--color-grayText); }
+  .text-lightGray { color: var(--color-lightGray); }
+  .text-grayBlue { color: var(--color-grayBlue); }
+  .text-deepBlueHead { color: var(--color-deepBlueHead); }
+  .text-gray2 { color: var(--color-gray2); }
+}
